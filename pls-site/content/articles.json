@@ -545,15 +545,15 @@
       "author": "Dr. Ahmad Helwani",
       "contactEmail": "ah@pls-uae.com",
       "bodyFragment": "content/articles/uae-einvoicing-faq-invoice-checks.html",
-      "bodyFragmentSha256": "52a8976d4cb94624884f5b5f211fd71b72bf1a45e31dcee4f75ad30b91cb6040",
+      "bodyFragmentSha256": "a18686c947ac70f8c31bc40997a1b22e4c8c3678497dc9cd3747b6b388bbe608",
       "servicePath": "/services/accounting-bookkeeping-dubai/",
       "category": "E-Invoicing",
       "sourceLinks": [
         "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
         "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf"
       ],
-      "wordCountApprox": 790,
-      "dateModified": "2026-11-16T09:21:34+04:00"
+      "wordCountApprox": 809,
+      "dateModified": "2026-11-29T14:27:16+04:00"
     },
     {
       "id": "card-payment-settlement-reconciliation-uae",
@@ -647,6 +647,37 @@
         "https://tax.gov.ae/en/content/determination.of.taxable.income.aspx",
         "https://tax.gov.ae/ar/content/Determination.of.Taxable.Income.AR.aspx"
       ]
+    },
+    {
+      "coverImage": "assets/articles/uae-einvoicing-readiness.jpg",
+      "coverImageSha256": "293806a95f50acce271433fade67a6aa68eaecf02911086e430f33da4b857d83",
+      "imageWidth": 1536,
+      "imageHeight": 1024,
+      "imageBytes": 224257,
+      "imageAlt": "Conceptual illustration of an accounting desk with digital and paper invoices.",
+      "imageCaption": "AI-generated conceptual topic image.",
+      "id": "uae-e-invoicing-november-2026-exempt-invoices-and-buyer-ids",
+      "title": "UAE e-invoicing for businesses under AED 50 million: what changed in November?",
+      "seoTitle": "UAE e-invoicing under AED 50m: November 2026 update | PLS",
+      "slug": "uae-e-invoicing-november-2026-exempt-invoices-and-buyer-ids",
+      "date": "2026-11-29",
+      "dateText": "29 November 2026",
+      "publicationAt": "2026-11-29T14:27:16+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "description": "When to use UAE e-invoice codes 380 and 480, which overseas buyer details to collect and how to test an advance in Zoho Books before the 2027 rollout.",
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/uae-e-invoicing-november-2026-exempt-invoices-and-buyer-ids.html",
+      "bodyFragmentSha256": "2910c54fab8572c5c8eacc1ec9095c44851dcf85d52512ee8064637bc19147e5",
+      "servicePath": "/services/accounting-bookkeeping-dubai/",
+      "category": "E-Invoicing",
+      "sourceLinks": [
+        "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+        "https://mof.gov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf"
+      ],
+      "wordCountApprox": 589,
+      "dateModified": "2026-11-29T14:27:16+04:00"
     }
   ]
 }
