@@ -678,6 +678,36 @@
       ],
       "wordCountApprox": 589,
       "dateModified": "2026-11-29T14:27:16+04:00"
+    },
+    {
+      "coverImage": "assets/articles/uae-einvoicing-readiness.jpg",
+      "coverImageSha256": "293806a95f50acce271433fade67a6aa68eaecf02911086e430f33da4b857d83",
+      "imageWidth": 1536,
+      "imageHeight": 1024,
+      "imageBytes": 224257,
+      "imageAlt": "Conceptual illustration of an accounting desk with digital and paper invoices.",
+      "imageCaption": "AI-generated conceptual topic image.",
+      "id": "uae-e-invoicing-guide-three-checks-for-business-owners",
+      "slug": "uae-e-invoicing-guide-three-checks-for-business-owners",
+      "title": "The UAE has updated its e-invoicing guide. Three checks for business owners",
+      "seoTitle": "UAE E-Invoicing Guide Updated: Three Checks for Business Owners",
+      "date": "2026-11-29",
+      "dateText": "29 November 2026",
+      "publicationAt": "2026-11-29T14:50:05+04:00",
+      "dateModified": "2026-11-29T14:50:05+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/uae-e-invoicing-guide-three-checks-for-business-owners.html",
+      "bodyFragmentSha256": "765f9ebc46ab5bfe284f263bd65785d5b8625a4d32d657c2e603543648daa934",
+      "description": "The UAE Ministry of Finance updated its e-invoicing guide on 25 November 2026. Check your deadline, your invoice data and a test sale with your provider.",
+      "category": "E-Invoicing",
+      "servicePath": "/services/zoho-books-e-invoicing-uae/",
+      "sourceLinks": [
+        "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+        "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/"
+      ]
     }
   ]
 }
