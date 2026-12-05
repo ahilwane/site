@@ -321,7 +321,7 @@
       "dateText": "26 November 2025",
       "publicationAt": "2025-11-26T00:00:00+04:00",
       "republishedAt": "2026-11-02T04:17:59+00:00",
-      "dateModified": "2026-11-02T04:17:59+00:00",
+      "dateModified": "2026-12-05T13:00:00+04:00",
       "status": "published",
       "includeInCurrentPublicBuild": true,
       "author": "Dr. Ahmad Helwani",
@@ -333,7 +333,7 @@
       "imageWidth": 1536,
       "imageHeight": 1024,
       "imageBytes": 235124,
-      "bodyFragmentSha256": "378b9cd294e28300c18cd67b32fd3f03bfa1afba05facbcb0b6482b87d878e5a",
+      "bodyFragmentSha256": "3f6ff9dc45936a7f90476188b0a2788dc71a390751eda3c97c3f88d571ae5720",
       "coverImageSha256": "16f9b4bd167a9f76cad35e6ca2167ddc5fc9e1b64327a3ebd97955f7f157f1f5",
       "sourceLinks": [
         "https://www.linkedin.com/posts/ahmad-helwani_the-2025-update-to-oecd-model-tax-convention-activity-7399307660287873024-ylV5",
@@ -344,7 +344,7 @@
         "https://mof.gov.ae/en/news/ministry-of-finance-issues-new-decisions-relating-to-tax-grouping-interest-capping-and-unincorporated-partnerships/",
         "https://mof.gov.ae/en/news/the-ministry-of-finance-publishes-mutual-agreement-procedure-guidance-for-taxpayers/"
       ],
-      "wordCountApprox": 616
+      "wordCountApprox": 839
     },
     {
       "originalSource": "https://www.linkedin.com/posts/ahmad-helwani_family-foundations-guide-june-2026-activity-7470698391459483648-0nDH",
