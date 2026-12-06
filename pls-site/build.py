@@ -539,8 +539,13 @@ class Builder:
         }
         service = services.get(article['slug'])
         if not service and article.get('servicePath'):
-            label = 'Explore accounting and reporting support' if article['servicePath'] == '/services/accounting-bookkeeping-dubai/' else 'Explore Corporate Tax advisory and filing'
-            service = (article['servicePath'], label)
+            path = article['servicePath']
+            labels = {
+                '/services/accounting-bookkeeping-dubai/': 'Explore accounting and reporting support',
+                '/services/corporate-tax-dubai/': 'Explore Corporate Tax advisory and filing',
+                '/services/zoho-books-e-invoicing-uae/': 'Explore Zoho Books and e-invoicing support',
+            }
+            service = (path, labels.get(path, 'Explore the related PLS service'))
         if not service:
             return ''
         return '<p class="eyebrow">Related PLS service</p><p>' + link(*service) + '</p>'
