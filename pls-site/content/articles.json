@@ -740,6 +740,36 @@
         "https://tax.gov.ae/DataFolder/Files/Pdf/2022/Get%20to%20know%20your%20Tax%20Obligations.pdf",
         "https://tax.gov.ae/en/media.centre/News/pr.28082025.aspx"
       ]
+    },
+    {
+      "coverImage": "assets/articles/transfer-pricing-archive.jpg",
+      "coverImageSha256": "cefb382c90195ee9dfb0febf33fc2bd62ffaac8032753d6fa8658541ae8a7518",
+      "imageHeight": 1024,
+      "imageWidth": 1536,
+      "imageBytes": 198423,
+      "imageAlt": "Illustrative financial analyst comparing related-party transaction records in a Dubai office.",
+      "imageCaption": "AI-generated illustrative editorial photograph.",
+      "id": "related-party-loan-interest-reconciliation-uae",
+      "slug": "related-party-loan-interest-reconciliation-uae",
+      "title": "How do I reconcile interest on a related-party loan before a UAE transfer pricing study?",
+      "seoTitle": "UAE related-party loans: reconciling interest before a transfer pricing study",
+      "date": "2026-12-08",
+      "dateText": "8 December 2026",
+      "publicationAt": "2026-12-08T13:00:00+04:00",
+      "dateModified": "2026-12-08T13:00:00+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/related-party-loan-interest-reconciliation-uae.html",
+      "bodyFragmentSha256": "4cae3ffc2a3c7d67c60afa4d0c6ebc5e30df62fae9d5c8c457aa9c0a4ebcd195",
+      "description": "Use a worked AED loan example to reconcile principal, accrued interest and payments, then prepare the records an adviser needs to benchmark the borrowing terms.",
+      "category": "Tax and accounting",
+      "servicePath": "/services/accounting-bookkeeping-dubai/",
+      "sourceLinks": [
+        "https://tax.gov.ae/en/content/transfer.pricing.guide.ctgtp1.aspx",
+        "https://tax.gov.ae/en/faq.aspx?keyword=Do%20taxpayers%20need%20to%20consider%20whether%20intra-group%20loan%20arrangements%20are%20at%20arm%27s%20length%3F"
+      ]
     }
   ]
 }
