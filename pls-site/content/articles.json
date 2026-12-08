@@ -799,6 +799,76 @@
       "sourceLinks": [
         "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
       ]
+    },
+    {
+      "coverImage": "assets/articles/vat-refund-uae-2026.jpg",
+      "coverImageSha256": "1b48d880bfefb315cbb470cffb870a8c175658f374c8d03f89addbd9f1c514cc",
+      "imageHeight": 1254,
+      "imageWidth": 1254,
+      "imageBytes": 237201,
+      "imageAlt": "Reconciled business paperwork, calculator and coins on an accountant’s desk overlooking Dubai.",
+      "imageCaption": "AI-generated illustrative accounting scene.",
+      "id": "uae-vat-bad-debt-relief-unpaid-invoice",
+      "slug": "uae-vat-bad-debt-relief-unpaid-invoice",
+      "title": "Can a UAE business recover VAT when a customer never pays?",
+      "seoTitle": "UAE VAT bad debt relief on unpaid invoices | PLS Accounting",
+      "date": "2026-12-08",
+      "dateText": "8 December 2026",
+      "publicationAt": "2026-12-08T13:22:16+04:00",
+      "dateModified": "2026-12-08T13:22:16+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/uae-vat-bad-debt-relief-unpaid-invoice.html",
+      "bodyFragmentSha256": "7ca697e9754a600a71a806f79918129d8a402b9458409d717b393061bd258077",
+      "description": "Check the four conditions for UAE VAT bad debt relief, how to notify the customer and how to calculate the Box 1 adjustment on a partly paid invoice.",
+      "category": "VAT",
+      "servicePath": "/services/vat-reviews-dubai/",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "sourceLinks": [
+        "https://tax.gov.ae/datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025.pdf#page=31",
+        "https://tax.gov.ae/en/content/adjustment.on.account.of.bad.debt.relief.aspx",
+        "https://uaelegislation.gov.ae/ar/legislations/1227",
+        "https://tax.gov.ae/ar/content/adjustment.on.account.of.bad.debt.relief.aspx"
+      ]
+    },
+    {
+      "coverImage": "assets/articles/corporate-tax-readiness-archive.jpg",
+      "coverImageSha256": "39e855b3ed73b35b5f04f8878d9bc74f28de0c89b1704f065d3bf72c300b1f01",
+      "imageHeight": 1024,
+      "imageWidth": 1536,
+      "imageBytes": 267218,
+      "imageAlt": "Illustrative organised accounting records, laptop and calculator prepared for a corporate tax review.",
+      "imageCaption": "AI-generated illustrative editorial photograph.",
+      "id": "uae-owner-director-salary-bonus-corporate-tax",
+      "slug": "uae-owner-director-salary-bonus-corporate-tax",
+      "title": "Can a UAE company deduct its owner-director’s salary and bonus?",
+      "seoTitle": "Owner-director pay and UAE Corporate Tax | PLS Accounting",
+      "date": "2026-12-08",
+      "dateText": "8 December 2026",
+      "publicationAt": "2026-12-08T13:22:16+04:00",
+      "dateModified": "2026-12-08T13:22:16+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/uae-owner-director-salary-bonus-corporate-tax.html",
+      "bodyFragmentSha256": "187a46f71663ed9b82062c20a61dac8f8c11a115bb87f5de76b727cbaa514b88",
+      "description": "See how a Dubai LLC can support the market value of its director’s pay and when the AED 500,000 connected-person disclosure threshold applies.",
+      "category": "Corporate Tax",
+      "servicePath": "/services/corporate-tax-dubai/",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "sourceLinks": [
+        "https://tax.gov.ae/datafolder/Files/Legislation/Corporate%20Tax/CT%20law%20final/Federal-Decree-Law-No.47-24-10-2025.pdf#page=43",
+        "https://tax.gov.ae/datafolder/Files/Guides/CT/CT-Returns-EN-11-11-2024.pdf#page=119"
+      ]
     }
   ]
 }
