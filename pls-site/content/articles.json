@@ -770,6 +770,35 @@
         "https://tax.gov.ae/en/content/transfer.pricing.guide.ctgtp1.aspx",
         "https://tax.gov.ae/en/faq.aspx?keyword=Do%20taxpayers%20need%20to%20consider%20whether%20intra-group%20loan%20arrangements%20are%20at%20arm%27s%20length%3F"
       ]
+    },
+    {
+      "coverImage": "assets/articles/uae-einvoicing-readiness.jpg",
+      "coverImageSha256": "293806a95f50acce271433fade67a6aa68eaecf02911086e430f33da4b857d83",
+      "imageHeight": 1024,
+      "imageWidth": 1536,
+      "imageBytes": 224257,
+      "imageAlt": "Conceptual illustration of an accounting desk with digital and paper invoices.",
+      "imageCaption": "AI-generated conceptual topic image.",
+      "id": "uae-e-invoicing-duplicate-supplier-bills",
+      "slug": "uae-e-invoicing-duplicate-supplier-bills",
+      "title": "How to avoid paying a supplier twice under UAE e-invoicing",
+      "seoTitle": "UAE e-invoicing: prevent duplicate supplier bills | PLS Accounting",
+      "date": "2026-12-08",
+      "dateText": "8 December 2026",
+      "publicationAt": "2026-12-08T13:08:53+04:00",
+      "dateModified": "2026-12-08T13:08:53+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/uae-e-invoicing-duplicate-supplier-bills.html",
+      "bodyFragmentSha256": "1cf5bea4b3074db0ccdd2b7911fb6dc70d142b8cc1813b0628ce4c5fa24a3f69",
+      "description": "An e-invoice and its PDF copy can create two supplier bills. Test both arrival orders, match the delivery and check the payment proposal using an AED 5,250 example.",
+      "category": "E-invoicing",
+      "servicePath": "/services/zoho-books-e-invoicing-uae/",
+      "sourceLinks": [
+        "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+      ]
     }
   ]
 }
