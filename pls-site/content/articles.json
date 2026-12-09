@@ -869,6 +869,40 @@
         "https://tax.gov.ae/datafolder/Files/Legislation/Corporate%20Tax/CT%20law%20final/Federal-Decree-Law-No.47-24-10-2025.pdf#page=43",
         "https://tax.gov.ae/datafolder/Files/Guides/CT/CT-Returns-EN-11-11-2024.pdf#page=119"
       ]
+    },
+    {
+      "coverImage": "assets/articles/vat-refund-uae-2026.jpg",
+      "coverImageSha256": "1b48d880bfefb315cbb470cffb870a8c175658f374c8d03f89addbd9f1c514cc",
+      "imageWidth": 1254,
+      "imageHeight": 1254,
+      "imageBytes": 237201,
+      "imageAlt": "Reconciled business paperwork, calculator and coins on an accountant’s desk overlooking Dubai.",
+      "imageCaption": "AI-generated illustrative accounting scene.",
+      "id": "uae-vat-purchases-before-registration",
+      "slug": "uae-vat-purchases-before-registration",
+      "title": "Can a UAE business recover VAT on purchases made before VAT registration?",
+      "seoTitle": "Recovering UAE VAT on purchases before registration | PLS Accounting",
+      "description": "Work out which pre-registration costs a UAE business can claim in its first VAT return, with a Dubai stock example, the five-year service rule and an evidence checklist.",
+      "date": "2026-12-09",
+      "dateText": "9 December 2026",
+      "publicationAt": "2026-12-09T13:07:11+04:00",
+      "dateModified": "2026-12-09T13:07:11+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "category": "VAT",
+      "servicePath": "/services/vat-reviews-dubai/",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/uae-vat-purchases-before-registration.html",
+      "bodyFragmentSha256": "1e4c435921cfabe8a8131462a017b0bbb4205999c7b565133817264f52066746",
+      "sourceLinks": [
+        "https://tax.gov.ae/datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025.pdf#page=28",
+        "https://uaelegislation.gov.ae/ar/legislations/1227/download#page=26"
+      ]
     }
   ]
 }
