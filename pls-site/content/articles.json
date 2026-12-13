@@ -904,6 +904,74 @@
         "https://tax.gov.ae/datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025.pdf#page=28",
         "https://uaelegislation.gov.ae/ar/legislations/1227/download#page=26"
       ]
+    },
+    {
+      "coverImage": "assets/articles/dubai-accounting-e-invoicing-month-end.svg",
+      "coverImageSha256": "244f0dab12ace43abcfd91dfd2aeb60a44160ea348b9ff995672d79d29ccbd7a",
+      "imageWidth": 1200,
+      "imageHeight": 800,
+      "imageBytes": 2013,
+      "imageAlt": "Provider report with 42 invoices totalling AED 84,600 beside 41 sales entries totalling AED 83,400.",
+      "imageCaption": "Illustrative month-end comparison. One unmatched invoice accounts for the AED 1,200 difference.",
+      "id": "dubai-accounting-e-invoicing-month-end",
+      "slug": "dubai-accounting-e-invoicing-month-end",
+      "title": "Who reconciles UAE e-invoices when you outsource accounting?",
+      "seoTitle": "UAE e-invoicing and monthly bookkeeping in Dubai | PLS",
+      "description": "See how a Dubai business traces an AED 1,200 gap between its e-invoice report and sales register, and what to ask your bookkeeper and provider.",
+      "date": "2026-12-13",
+      "dateText": "13 December 2026",
+      "publicationAt": "2026-12-13T13:49:04+04:00",
+      "dateModified": "2026-12-13T13:49:04+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "category": "E-invoicing",
+      "servicePath": "/services/zoho-books-e-invoicing-uae/",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/dubai-accounting-e-invoicing-month-end.html",
+      "bodyFragmentSha256": "cce323dcfe1024be6ba1be9fb769fc27b9082a8f584ade6192d05f6df5dec468",
+      "sourceLinks": [
+        "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf"
+      ]
+    },
+    {
+      "coverImage": "assets/articles/zoho-books-uae-e-invoicing-setup-checks.svg",
+      "coverImageSha256": "a6943e90c01bd43e7f15622bd9772d8eaaa1a9502a52b090e5701b26f1b1b66e",
+      "imageWidth": 1200,
+      "imageHeight": 800,
+      "imageBytes": 2032,
+      "imageAlt": "Zoho Books checklist for an outgoing invoice and an incoming supplier bill.",
+      "imageCaption": "Check the outgoing status and reference, then match the incoming draft bill to the delivery.",
+      "id": "zoho-books-uae-e-invoicing-setup-checks",
+      "slug": "zoho-books-uae-e-invoicing-setup-checks",
+      "title": "Is your Zoho Books account ready for UAE e-invoicing?",
+      "seoTitle": "Zoho Books UAE e-invoicing setup checks | PLS Accounting",
+      "description": "Check the provider connection for your UAE business in Zoho Books, trace a sales invoice and review an incoming supplier bill before approving payment.",
+      "date": "2026-12-13",
+      "dateText": "13 December 2026",
+      "publicationAt": "2026-12-13T13:49:04+04:00",
+      "dateModified": "2026-12-13T13:49:04+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "category": "E-invoicing",
+      "servicePath": "/services/zoho-books-e-invoicing-uae/",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/zoho-books-uae-e-invoicing-setup-checks.html",
+      "bodyFragmentSha256": "d44b78c7bb61aff5fd790cf2d60163baa1303a90829b80273d5c05882bffdd5e",
+      "sourceLinks": [
+        "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+        "https://mof.gov.ae/en/about-us/initiatives/einvoicing/einvoicing-accredited-service-providers-asps/",
+        "https://www.zoho.com/ae/books/help/e-invoicing/"
+      ]
     }
   ]
 }

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+<title id="title">Month-end reconciliation</title>
+<rect width="1200" height="800" fill="#142962"/>
+<g font-family="Arial, sans-serif" fill="#fff">
+<rect x="78" y="89" width="57" height="9" rx="4.5" fill="#57dcc1"/>
+<text x="152" y="104" font-weight="bold" letter-spacing="3" font-size="26">PLS ACCOUNTING     /     UAE E-INVOICING</text>
+<text x="74" y="210" letter-spacing="-2" font-weight="bold" font-size="76">Month-end reconciliation</text>
+<g transform="translate(78 281)">
+<rect width="506" height="289" rx="22" fill="#f5f8ff" stroke="#f5f8ff" stroke-width="2"/>
+<rect x="32" y="31" width="62" height="48" rx="12" fill="#dce7ff"/><text x="63" y="65" text-anchor="middle" font-size="28" font-weight="bold" fill="#2449aa">01</text><text x="114" y="65" font-size="31" font-weight="bold" fill="#304763">Provider report</text>
+<path d="M32 109H474" stroke="#ccdaee" stroke-width="2"/><text x="31" y="181" font-weight="bold" font-size="58" fill="#162c60">42 invoices</text><text x="32" y="242" font-size="35" fill="#375373">AED 84,600</text></g>
+<g transform="translate(616 281)">
+<rect width="506" height="289" rx="22" fill="#f5f8ff" stroke="#f5f8ff" stroke-width="2"/>
+<rect x="32" y="31" width="62" height="48" rx="12" fill="#dce7ff"/><text x="63" y="65" text-anchor="middle" font-size="28" font-weight="bold" fill="#2449aa">02</text><text x="114" y="65" font-size="31" font-weight="bold" fill="#304763">Sales register</text>
+<path d="M32 109H474" stroke="#ccdaee" stroke-width="2"/><text x="31" y="181" font-weight="bold" font-size="58" fill="#162c60">41 invoices</text><text x="32" y="242" font-size="35" fill="#375373">AED 83,400</text></g>
+<rect x="78" y="619" rx="18" width="1044" height="106" fill="#99efdb"/>
+<text x="600" y="686" font-size="39" letter-spacing="-.5" font-weight="bold" fill="#132856" text-anchor="middle">Check the unmatched AED 1,200 invoice</text></g></svg>
