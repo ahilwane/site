@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Which seller number goes on the e-invoice?</title>
+  <desc id="desc">For a seller registered only for Corporate Tax, use the 10-digit TIN in IBT-032. A VAT-registered seller uses its 15-digit VAT TRN in IBT-031.</desc>
+  <rect width="1200" height="800" fill="#edf1ff"/>
+  <g font-family="Arial, sans-serif" fill="#142962">
+    <rect x="78" y="83" width="57" height="9" rx="4.5" fill="#14755a"/>
+    <text x="152" y="97" font-weight="bold" letter-spacing="3" font-size="26">PLS ACCOUNTING   /   UAE E-INVOICING</text>
+    <text x="74" y="208" font-weight="bold" font-size="76" letter-spacing="-2">Which seller ID do I use?</text>
+    <g transform="translate(76 271)">
+      <rect width="1048" height="202" rx="22" fill="#293f99"/>
+      <g fill="#fff">
+        <text x="44" y="69" font-size="35">Registered for Corporate Tax only</text>
+        <text x="42" y="152" font-size="66" font-weight="bold">10-digit TIN</text>
+        <rect x="750" y="53" width="252" height="96" rx="16" fill="#fff"/>
+        <text x="876" y="118" fill="#293f99" text-anchor="middle" font-weight="bold" font-size="46">IBT-032</text>
+      </g>
+    </g>
+    <g transform="translate(76 504)">
+      <rect width="1048" height="202" rx="22" fill="white" stroke="#c5d4f6" stroke-width="2"/>
+      <text x="44" y="69" font-size="35">Registered for VAT</text>
+      <text x="42" y="152" font-size="66" font-weight="bold">15-digit VAT TRN</text>
+      <rect x="750" y="53" width="252" height="96" rx="16" fill="#edf1ff"/>
+      <text x="876" y="118" text-anchor="middle" font-weight="bold" font-size="46">IBT-031</text>
+    </g>
+  </g>
+</svg>
