@@ -1008,6 +1008,40 @@
         "https://tax.gov.ae/en/taxes/Vat/uae.einvoicing.aspx",
         "https://tax.gov.ae/ar/taxes/Vat/uae.einvoicing.aspx"
       ]
+    },
+    {
+      "coverImage": "assets/articles/uae-einvoicing-readiness.jpg",
+      "coverImageSha256": "293806a95f50acce271433fade67a6aa68eaecf02911086e430f33da4b857d83",
+      "imageHeight": 1024,
+      "imageWidth": 1536,
+      "imageBytes": 224257,
+      "imageAlt": "Conceptual illustration of an accounting desk with digital and paper invoices.",
+      "imageCaption": "AI-generated conceptual topic image.",
+      "id": "uae-e-invoicing-accounting-readiness-test",
+      "slug": "uae-e-invoicing-accounting-readiness-test",
+      "title": "How to prepare for UAE e-invoicing in 2027 with one month of accounts",
+      "seoTitle": "UAE e-invoicing checklist for 2027 | PLS Accounting",
+      "description": "Prepare your accounts for UAE e-invoicing. Test a customer advance, a supplier invoice and an error before going live with your accredited provider.",
+      "date": "2026-12-15",
+      "dateText": "15 December 2026",
+      "publicationAt": "2026-12-15T13:07:19+04:00",
+      "status": "published",
+      "includeInCurrentPublicBuild": true,
+      "category": "E-invoicing",
+      "servicePath": "/services/zoho-books-e-invoicing-uae/",
+      "inLanguage": [
+        "en",
+        "ar"
+      ],
+      "author": "Dr. Ahmad Helwani",
+      "contactEmail": "ah@pls-uae.com",
+      "bodyFragment": "content/articles/uae-e-invoicing-accounting-readiness-test.html",
+      "bodyFragmentSha256": "6e2ed865bdb9e4f41f40da75889ccb55688054cfdf3d328ffa3edc06c72af1cf",
+      "sourceLinks": [
+        "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+        "https://mof.gov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+        "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+      ]
     }
   ]
 }
